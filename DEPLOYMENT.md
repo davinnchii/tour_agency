@@ -35,5 +35,5 @@ Demo logins after seeding: `operator@example.com` / `123456`, `agent@example.com
 ## Local development
 ```bash
 cd backend && cp .env.example .env && npm install && npm run dev
-cd frontend && npm install --legacy-peer-deps && npm run dev   # uses http://localhost:5000 by default
+cd frontend && npm install && npm run dev   # uses http://localhost:5000 by default
 ```

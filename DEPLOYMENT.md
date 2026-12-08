@@ -16,7 +16,7 @@ The app runs entirely on free tiers:
    `mongodb+srv://USER:PASS@cluster0.xxxxx.mongodb.net/tour_agency?retryWrites=true&w=majority`
 
 ## 2. API — Vercel
-1. Sign in to https://vercel.com with GitHub → **Add New → Project** → import `tour_agency`.
+1. Sign in to https://vercel.com with GitHub → **Add New → Project** → import `tour_agency` again as a *second* project (e.g. `tour-agency-api`). Your existing `tour-agency` Vercel project builds the frontend, so leave it as is.
 2. **Root Directory**: `backend`. Framework preset: *Other*. Leave build settings empty.
 3. Environment variables:
    - `MONGO_URI` = the Atlas string from step 1
@@ -29,6 +29,8 @@ The app runs entirely on free tiers:
 1. Repo **Settings → Secrets and variables → Actions → Variables** → add `VITE_API_URL` = `https://<project>.vercel.app` (no trailing slash, no `/api`).
 2. **Actions → Deploy frontend to GitHub Pages → Run workflow** (it also runs on every push to `main` that touches `frontend/`).
 3. **Settings → Pages**: source = *Deploy from a branch*, branch `gh-pages`, folder `/ (root)` (already the case).
+
+If you also keep the frontend on the existing `tour-agency` Vercel project, add the same `VITE_API_URL` there under *Settings → Environment Variables* and redeploy.
 
 Demo logins after seeding: `operator@example.com` / `123456`, `agent@example.com` / `123456`.
 

@@ -36,7 +36,7 @@ const App: React.FC = () => {
   return (
     <Provider store={store}>
       <ThemeProvider>
-        <Router> {/* Add basename for GitHub Pages */}
+        <Router basename={import.meta.env.BASE_URL}>
           {/* Toast Container for notifications */}
           <ToastContainerWithTheme />
 
